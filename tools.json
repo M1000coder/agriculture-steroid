@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Seed needed",
+    "kind": "mul",
+    "unit": "kg"
+  },
+  {
+    "name": "Germination-adjusted seed",
+    "kind": "ratio",
+    "unit": "kg"
+  },
+  {
+    "name": "Field area",
+    "kind": "area",
+    "unit": "ha"
+  },
+  {
+    "name": "Expected harvest",
+    "kind": "mul",
+    "unit": "t"
+  },
+  {
+    "name": "Crop revenue",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Fertiliser needed",
+    "kind": "mul",
+    "unit": "kg"
+  },
+  {
+    "name": "Spray volume",
+    "kind": "mul",
+    "unit": "L"
+  },
+  {
+    "name": "Spray tank loads",
+    "kind": "ratio",
+    "unit": "loads"
+  },
+  {
+    "name": "Irrigation volume",
+    "kind": "mul",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Feed per animal",
+    "kind": "ratio",
+    "unit": "kg"
+  },
+  {
+    "name": "Herd feed total",
+    "kind": "mul",
+    "unit": "kg"
+  },
+  {
+    "name": "Milk yield per cow",
+    "kind": "ratio",
+    "unit": "L"
+  },
+  {
+    "name": "Egg production rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Bale count",
+    "kind": "material",
+    "unit": "bales"
+  },
+  {
+    "name": "Silage volume",
+    "kind": "volume",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Fuel per hectare",
+    "kind": "ratio",
+    "unit": "L/ha"
+  },
+  {
+    "name": "Machinery cost",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Gross margin per ha",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Break-even yield",
+    "kind": "ratio",
+    "unit": "t/ha"
+  },
+  {
+    "name": "Price per tonne needed",
+    "kind": "ratio",
+    "unit": "\u20ac/t"
+  }
+]
